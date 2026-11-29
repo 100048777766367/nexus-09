@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Mount Democrat",
-        "state's",
         "Ashtabula",
         "Medical Center:",
         "Like",
@@ -99,10 +97,11 @@
         "Houses",
         "Ministry Int",
         "Illinois",
-        "172: Illinois"
+        "172: Illinois",
+        "Portingbury",
+        "Portingbury Hills"
     ],
     "edges": [
-        "Flows ==[northwestward]==> and empti",
         "Garden ==[city–mitchel]==> Field Secondary:",
         "Power ==[and]==> Control: Domestic",
         "Beltway ==[plaza]==> Mall: The",
@@ -251,6 +250,7 @@
         "Lukas ==[werro:]==> Lukas Werro",
         "Interior ==[ministry]==> Palace: The",
         "Houses ==[the]==> Ministry Int",
-        "Illinois ==[route]==> 172: Illinois"
+        "Illinois ==[route]==> 172: Illinois",
+        "Portingbury ==[hills:]==> Portingbury Hills"
     ]
 }

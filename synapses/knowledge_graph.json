@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Arista Records",
-        "Mount",
         "Mount Democrat",
         "state's",
         "Ashtabula",
@@ -99,10 +97,11 @@
         "Interior",
         "Palace: The",
         "Houses",
-        "Ministry Int"
+        "Ministry Int",
+        "Illinois",
+        "172: Illinois"
     ],
     "edges": [
-        "Betsiboka ==[river:]==> The Betsiboka",
         "Flows ==[northwestward]==> and empti",
         "Garden ==[city–mitchel]==> Field Secondary:",
         "Power ==[and]==> Control: Domestic",
@@ -251,6 +250,7 @@
         "Ian ==[berry]==> (artist): Ian",
         "Lukas ==[werro:]==> Lukas Werro",
         "Interior ==[ministry]==> Palace: The",
-        "Houses ==[the]==> Ministry Int"
+        "Houses ==[the]==> Ministry Int",
+        "Illinois ==[route]==> 172: Illinois"
     ]
 }

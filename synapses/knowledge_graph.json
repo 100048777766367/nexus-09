@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Ashtabula",
-        "Medical Center:",
         "Like",
         "Gaiden: The",
         "Lambom",
@@ -99,10 +97,11 @@
         "Illinois",
         "172: Illinois",
         "Portingbury",
-        "Portingbury Hills"
+        "Portingbury Hills",
+        "Jackie's",
+        "Jackie's Pal"
     ],
     "edges": [
-        "Garden ==[city–mitchel]==> Field Secondary:",
         "Power ==[and]==> Control: Domestic",
         "Beltway ==[plaza]==> Mall: The",
         "Was ==[developed]==> Sidney",
@@ -251,6 +250,7 @@
         "Interior ==[ministry]==> Palace: The",
         "Houses ==[the]==> Ministry Int",
         "Illinois ==[route]==> 172: Illinois",
-        "Portingbury ==[hills:]==> Portingbury Hills"
+        "Portingbury ==[hills:]==> Portingbury Hills",
+        "Jackie's ==[pal:]==> Jackie's Pal"
     ]
 }

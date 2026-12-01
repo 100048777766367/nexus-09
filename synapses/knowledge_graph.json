@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Kim",
-        "Military University:",
         "College",
         "Arts: The",
         "Muhsin",
@@ -99,10 +97,11 @@
         "Found",
         "America",
         "Olaleye",
-        "Olaleye Onikuyide"
+        "Olaleye Onikuyide",
+        "Wayana",
+        "Wayana language"
     ],
     "edges": [
-        "Brown ==[and]==> First National",
         "Under ==[arizona]==> Skies: Under",
         "Wisconsin's ==[congressional]==> districts: Wisconsin",
         "Philippe ==[collas:]==> Philippe Collas",
@@ -251,6 +250,7 @@
         "Jackie's ==[pal:]==> Jackie's Pal",
         "Amphicerus ==[teres:]==> Amphicerus teres",
         "Found ==[north]==> America",
-        "Olaleye ==[onikuyide:]==> Olaleye Onikuyide"
+        "Olaleye ==[onikuyide:]==> Olaleye Onikuyide",
+        "Wayana ==[language:]==> Wayana language"
     ]
 }

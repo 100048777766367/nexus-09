@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Luckey:",
-        "Dana Luckey",
         "Kim",
         "Military University:",
         "College",
@@ -99,10 +97,11 @@
         "Amphicerus",
         "Amphicerus teres",
         "Found",
-        "America"
+        "America",
+        "Olaleye",
+        "Olaleye Onikuyide"
     ],
     "edges": [
-        "Was ==[developed]==> Sidney",
         "Brown ==[and]==> First National",
         "Under ==[arizona]==> Skies: Under",
         "Wisconsin's ==[congressional]==> districts: Wisconsin",
@@ -251,6 +250,7 @@
         "Portingbury ==[hills:]==> Portingbury Hills",
         "Jackie's ==[pal:]==> Jackie's Pal",
         "Amphicerus ==[teres:]==> Amphicerus teres",
-        "Found ==[north]==> America"
+        "Found ==[north]==> America",
+        "Olaleye ==[onikuyide:]==> Olaleye Onikuyide"
     ]
 }

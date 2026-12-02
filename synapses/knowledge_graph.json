@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "College",
-        "Arts: The",
-        "Muhsin",
-        "Muhsin Muhammad",
         "Foundation",
         "album): Foundation",
         "main styles",
@@ -99,11 +95,13 @@
         "Olaleye",
         "Olaleye Onikuyide",
         "Wayana",
-        "Wayana language"
+        "Wayana language",
+        "Asim",
+        "Dasgupta Indian",
+        "Served",
+        "finance and"
     ],
     "edges": [
-        "Under ==[arizona]==> Skies: Under",
-        "Wisconsin's ==[congressional]==> districts: Wisconsin",
         "Philippe ==[collas:]==> Philippe Collas",
         "Phosphoribosylaminoimidazole ==[carboxylase:]==> The enzyme",
         "21) ==[involved]==> nucleotide biosynth",
@@ -251,6 +249,8 @@
         "Amphicerus ==[teres:]==> Amphicerus teres",
         "Found ==[north]==> America",
         "Olaleye ==[onikuyide:]==> Olaleye Onikuyide",
-        "Wayana ==[language:]==> Wayana language"
+        "Wayana ==[language:]==> Wayana language",
+        "Asim ==[kumar]==> Dasgupta Indian",
+        "Served ==[minister]==> finance and"
     ]
 }

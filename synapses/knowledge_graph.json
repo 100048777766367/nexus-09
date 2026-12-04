@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "main styles",
-        "Ophir",
         "Ophir Pines-Paz",
         "Juan Mirabal,",
         "Minx",
@@ -99,10 +97,11 @@
         "Served",
         "finance and",
         "Nothing",
-        "(Forrest Frank"
+        "(Forrest Frank",
+        "Vahininchya",
+        "Vahininchya Bangdya"
     ],
     "edges": [
-        "Phosphoribosylaminoimidazole ==[carboxylase:]==> The enzyme",
         "21) ==[involved]==> nucleotide biosynth",
         "X:in: ==[x:in]==> multinational girl",
         "Managed ==[beby]==> Entertainment, the",
@@ -251,6 +250,7 @@
         "Wayana ==[language:]==> Wayana language",
         "Asim ==[kumar]==> Dasgupta Indian",
         "Served ==[minister]==> finance and",
-        "Nothing ==[else]==> (Forrest Frank"
+        "Nothing ==[else]==> (Forrest Frank",
+        "Vahininchya ==[bangdya:]==> Vahininchya Bangdya"
     ]
 }

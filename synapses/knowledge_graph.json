@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Tears",
-        "Carpenter song):",
         "August 29,",
         "Walter",
         "The Walter",
@@ -99,10 +97,11 @@
         "Takasaki:",
         "city located",
         "August",
-        "the city"
+        "the city",
+        "Daly",
+        "Daly Castle"
     ],
     "edges": [
-        "Carlo ==[cokxxx]==> Nutten Carlo",
         "The ==[album]==> was titled",
         "Slovak ==[lines:]==> Slovak Lines",
         "Slovak ==[company]==> operating urban,",
@@ -251,6 +250,7 @@
         "Vahininchya ==[bangdya:]==> Vahininchya Bangdya",
         "Massachusetts ==[house]==> Representatives' 22nd",
         "Takasaki: ==[takasaki]==> city located",
-        "August ==[2020,]==> the city"
+        "August ==[2020,]==> the city",
+        "Daly ==[castle:]==> Daly Castle"
     ]
 }

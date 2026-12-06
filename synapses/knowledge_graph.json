@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "The Walter",
-        "State",
-        "Preacher: Samuel",
-        "Club",
         "Palermo: Club",
         "has British",
         "National",
@@ -99,11 +95,13 @@
         "Daly",
         "Daly Castle",
         "Nexus-09:",
-        "Trùng Đại"
+        "Trùng Đại",
+        "Catherine",
+        "(singer): Catherine",
+        "1976,",
+        "Eurovision Song"
     ],
     "edges": [
-        "Slovak ==[lines:]==> Slovak Lines",
-        "Slovak ==[company]==> operating urban,",
         "Was ==[created]==> rena",
         "Battle ==[brescia]==> (312): The",
         "Hackensack ==[bus]==> Terminal: Hackensack",
@@ -251,6 +249,8 @@
         "Takasaki: ==[takasaki]==> city located",
         "August ==[2020,]==> the city",
         "Daly ==[castle:]==> Daly Castle",
-        "Nexus-09: ==[cửu]==> Trùng Đại"
+        "Nexus-09: ==[cửu]==> Trùng Đại",
+        "Catherine ==[ferry]==> (singer): Catherine",
+        "1976, ==[the]==> Eurovision Song"
     ]
 }

@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "August 29,",
-        "Walter",
         "The Walter",
         "State",
         "Preacher: Samuel",
@@ -99,10 +97,11 @@
         "August",
         "the city",
         "Daly",
-        "Daly Castle"
+        "Daly Castle",
+        "Nexus-09:",
+        "Trùng Đại"
     ],
     "edges": [
-        "The ==[album]==> was titled",
         "Slovak ==[lines:]==> Slovak Lines",
         "Slovak ==[company]==> operating urban,",
         "Was ==[created]==> rena",
@@ -251,6 +250,7 @@
         "Massachusetts ==[house]==> Representatives' 22nd",
         "Takasaki: ==[takasaki]==> city located",
         "August ==[2020,]==> the city",
-        "Daly ==[castle:]==> Daly Castle"
+        "Daly ==[castle:]==> Daly Castle",
+        "Nexus-09: ==[cửu]==> Trùng Đại"
     ]
 }

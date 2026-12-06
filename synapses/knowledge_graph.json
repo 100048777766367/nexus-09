@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Palermo: Club",
-        "has British",
         "National",
         "Horse: The",
         "Treak",
@@ -99,10 +97,11 @@
         "Catherine",
         "(singer): Catherine",
         "1976,",
-        "Eurovision Song"
+        "Eurovision Song",
+        "Smith",
+        "Leonard Bingley"
     ],
     "edges": [
-        "Was ==[created]==> rena",
         "Battle ==[brescia]==> (312): The",
         "Hackensack ==[bus]==> Terminal: Hackensack",
         "United ==[nations]==> Security Council",
@@ -251,6 +250,7 @@
         "Daly ==[castle:]==> Daly Castle",
         "Nexus-09: ==[cửu]==> Trùng Đại",
         "Catherine ==[ferry]==> (singer): Catherine",
-        "1976, ==[the]==> Eurovision Song"
+        "1976, ==[the]==> Eurovision Song",
+        "Smith ==[(musician):]==> Leonard Bingley"
     ]
 }

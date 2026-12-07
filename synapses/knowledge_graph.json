@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "National",
-        "Horse: The",
-        "Treak",
         "Cavern: Treak",
         "Castleton Site",
         "Saint-geours-d'auribat:",
@@ -99,11 +96,12 @@
         "1976,",
         "Eurovision Song",
         "Smith",
-        "Leonard Bingley"
+        "Leonard Bingley",
+        "Day's",
+        "Barilius evezardi",
+        "India, specificall"
     ],
     "edges": [
-        "Battle ==[brescia]==> (312): The",
-        "Hackensack ==[bus]==> Terminal: Hackensack",
         "United ==[nations]==> Security Council",
         "Pubg: ==[battlegrounds:]==> PUBG: Battlegrounds,",
         "Dominique ==[farrugia:]==> Dominique Farrugia",
@@ -251,6 +249,8 @@
         "Nexus-09: ==[cửu]==> Trùng Đại",
         "Catherine ==[ferry]==> (singer): Catherine",
         "1976, ==[the]==> Eurovision Song",
-        "Smith ==[(musician):]==> Leonard Bingley"
+        "Smith ==[(musician):]==> Leonard Bingley",
+        "Day's ==[baril:]==> Barilius evezardi",
+        "Found ==[maharashtra]==> India, specificall"
     ]
 }

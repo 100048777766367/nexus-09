@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Cavern: Treak",
-        "Castleton Site",
         "Saint-geours-d'auribat:",
         "commune the",
         "Lsu",
@@ -99,10 +97,11 @@
         "Leonard Bingley",
         "Day's",
         "Barilius evezardi",
-        "India, specificall"
+        "India, specificall",
+        "Moorthorpe:",
+        "village the"
     ],
     "edges": [
-        "United ==[nations]==> Security Council",
         "Pubg: ==[battlegrounds:]==> PUBG: Battlegrounds,",
         "Dominique ==[farrugia:]==> Dominique Farrugia",
         "San ==[francesco]==> degli Scarioni,",
@@ -251,6 +250,7 @@
         "1976, ==[the]==> Eurovision Song",
         "Smith ==[(musician):]==> Leonard Bingley",
         "Day's ==[baril:]==> Barilius evezardi",
-        "Found ==[maharashtra]==> India, specificall"
+        "Found ==[maharashtra]==> India, specificall",
+        "Moorthorpe: ==[moorthorpe]==> village the"
     ]
 }

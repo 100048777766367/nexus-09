@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Saint-geours-d'auribat:",
-        "commune the",
-        "Lsu",
-        "Stadium: The",
         "Gibson",
         "The Gibson",
         "170th",
@@ -99,11 +95,13 @@
         "Barilius evezardi",
         "India, specificall",
         "Moorthorpe:",
-        "village the"
+        "village the",
+        "Sebastian",
+        "Sebastian Kosiorek",
+        "Competed",
+        "2004 Summer"
     ],
     "edges": [
-        "Pubg: ==[battlegrounds:]==> PUBG: Battlegrounds,",
-        "Dominique ==[farrugia:]==> Dominique Farrugia",
         "San ==[francesco]==> degli Scarioni,",
         "Lalon ==[band:]==> Lalon Bangladeshi",
         "Adit: ==[adit]==> stulm",
@@ -251,6 +249,8 @@
         "Smith ==[(musician):]==> Leonard Bingley",
         "Day's ==[baril:]==> Barilius evezardi",
         "Found ==[maharashtra]==> India, specificall",
-        "Moorthorpe: ==[moorthorpe]==> village the"
+        "Moorthorpe: ==[moorthorpe]==> village the",
+        "Sebastian ==[kosiorek:]==> Sebastian Kosiorek",
+        "Competed ==[the]==> 2004 Summer"
     ]
 }

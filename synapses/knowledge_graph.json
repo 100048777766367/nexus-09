@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Gibson",
-        "The Gibson",
         "170th",
         "station (IND",
         "Fexlamose:",
@@ -99,10 +97,11 @@
         "Sebastian",
         "Sebastian Kosiorek",
         "Competed",
-        "2004 Summer"
+        "2004 Summer",
+        "Solli",
+        "stop: Solli"
     ],
     "edges": [
-        "San ==[francesco]==> degli Scarioni,",
         "Lalon ==[band:]==> Lalon Bangladeshi",
         "Adit: ==[adit]==> stulm",
         "Horizontal ==[nearly]==> horizontal passage",
@@ -251,6 +250,7 @@
         "Found ==[maharashtra]==> India, specificall",
         "Moorthorpe: ==[moorthorpe]==> village the",
         "Sebastian ==[kosiorek:]==> Sebastian Kosiorek",
-        "Competed ==[the]==> 2004 Summer"
+        "Competed ==[the]==> 2004 Summer",
+        "Solli ==[tram]==> stop: Solli"
     ]
 }

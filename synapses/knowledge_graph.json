@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "170th",
-        "station (IND",
-        "Fexlamose:",
-        "investigational new",
         "Nonchalanta,",
         "Nonchalanta ghost",
         "Located",
@@ -99,11 +95,13 @@
         "Competed",
         "2004 Summer",
         "Solli",
-        "stop: Solli"
+        "stop: Solli",
+        "Bob",
+        "Robert William",
+        "Hosted",
+        "The"
     ],
     "edges": [
-        "Lalon ==[band:]==> Lalon Bangladeshi",
-        "Adit: ==[adit]==> stulm",
         "Horizontal ==[nearly]==> horizontal passage",
         "Miners ==[can]==> use adits",
         "Mercator ==[cooper:]==> Mercator Cooper",
@@ -251,6 +249,8 @@
         "Moorthorpe: ==[moorthorpe]==> village the",
         "Sebastian ==[kosiorek:]==> Sebastian Kosiorek",
         "Competed ==[the]==> 2004 Summer",
-        "Solli ==[tram]==> stop: Solli"
+        "Solli ==[tram]==> stop: Solli",
+        "Bob ==[barker:]==> Robert William",
+        "Hosted ==[cbs's]==> The"
     ]
 }

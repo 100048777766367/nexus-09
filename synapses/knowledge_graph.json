@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "exclusively the",
-        "High-grade",
         "intraepithelial neoplasia:",
         "Gja5:",
         "junction alpha-5",
@@ -99,10 +97,11 @@
         "village and",
         "attra",
         "5rocks:",
-        "was company"
+        "was company",
+        "Veronica",
+        "Veronica Mihailov-Moraru"
     ],
     "edges": [
-        "Tripolium ==[pannonicum:]==> Tripolium pannonicum,",
         "Cornulețe: ==[cornulețe]==> are Romanian",
         "Sir ==[chethimattathu]==> Philip 2015",
         "Charley ==[van]==> Weerd: Anton",
@@ -251,6 +250,7 @@
         "Pgk1p2: ==[phosphoglycerate]==> kinase pseudogene",
         "Ružiná: ==[ružiná]==> village and",
         "The ==[town's]==> attra",
-        "5rocks: ==[5rocks]==> was company"
+        "5rocks: ==[5rocks]==> was company",
+        "Veronica ==[mihailov-moraru:]==> Veronica Mihailov-Moraru"
     ]
 }

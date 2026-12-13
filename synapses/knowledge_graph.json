@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "intraepithelial neoplasia:",
-        "Gja5:",
-        "junction alpha-5",
-        "Lalgarhi,",
         "Lalgarhi village",
         "2011,",
         "population 936,",
@@ -99,11 +95,13 @@
         "5rocks:",
         "was company",
         "Veronica",
-        "Veronica Mihailov-Moraru"
+        "Veronica Mihailov-Moraru",
+        "Cemaes",
+        "Cemaes Head",
+        "Lies",
+        "community Dogmaels,"
     ],
     "edges": [
-        "Cornulețe: ==[cornulețe]==> are Romanian",
-        "Sir ==[chethimattathu]==> Philip 2015",
         "Charley ==[van]==> Weerd: Anton",
         "Solace ==[(uncle]==> Waffles EP):",
         "Yavne–east ==[railway]==> station: Yavne–East",
@@ -251,6 +249,8 @@
         "Ružiná: ==[ružiná]==> village and",
         "The ==[town's]==> attra",
         "5rocks: ==[5rocks]==> was company",
-        "Veronica ==[mihailov-moraru:]==> Veronica Mihailov-Moraru"
+        "Veronica ==[mihailov-moraru:]==> Veronica Mihailov-Moraru",
+        "Cemaes ==[head:]==> Cemaes Head",
+        "Lies ==[the]==> community Dogmaels,"
     ]
 }

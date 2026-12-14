@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lalgarhi village",
-        "2011,",
         "population 936,",
         "Race Asia",
         "Afonso",
@@ -99,10 +97,11 @@
         "Cemaes",
         "Cemaes Head",
         "Lies",
-        "community Dogmaels,"
+        "community Dogmaels,",
+        "Othello",
+        "British film):"
     ],
     "edges": [
-        "Charley ==[van]==> Weerd: Anton",
         "Solace ==[(uncle]==> Waffles EP):",
         "Yavne–east ==[railway]==> station: Yavne–East",
         "The ==[suburban]==> line Binyamina/Netanya",
@@ -251,6 +250,7 @@
         "5rocks: ==[5rocks]==> was company",
         "Veronica ==[mihailov-moraru:]==> Veronica Mihailov-Moraru",
         "Cemaes ==[head:]==> Cemaes Head",
-        "Lies ==[the]==> community Dogmaels,"
+        "Lies ==[the]==> community Dogmaels,",
+        "Othello ==[(1965]==> British film):"
     ]
 }

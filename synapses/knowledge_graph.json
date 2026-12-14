@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "population 936,",
-        "Race Asia",
         "Afonso",
         "Afonso Oliveira",
         "Classics",
@@ -99,10 +97,11 @@
         "Lies",
         "community Dogmaels,",
         "Othello",
-        "British film):"
+        "British film):",
+        "Ciremai",
+        "Ciremai Indonesian"
     ],
     "edges": [
-        "Solace ==[(uncle]==> Waffles EP):",
         "Yavne–east ==[railway]==> station: Yavne–East",
         "The ==[suburban]==> line Binyamina/Netanya",
         "Mademoiselle ==[from]==> Paris: Mademoiselle",
@@ -251,6 +250,7 @@
         "Veronica ==[mihailov-moraru:]==> Veronica Mihailov-Moraru",
         "Cemaes ==[head:]==> Cemaes Head",
         "Lies ==[the]==> community Dogmaels,",
-        "Othello ==[(1965]==> British film):"
+        "Othello ==[(1965]==> British film):",
+        "Ciremai ==[(train):]==> Ciremai Indonesian"
     ]
 }

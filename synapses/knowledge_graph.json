@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Afonso",
-        "Afonso Oliveira",
         "Classics",
         "(Glen Campbell",
         "Mejor",
@@ -99,10 +97,11 @@
         "Othello",
         "British film):",
         "Ciremai",
-        "Ciremai Indonesian"
+        "Ciremai Indonesian",
+        "1975",
+        "Ecuatoriano Fútbol"
     ],
     "edges": [
-        "Yavne–east ==[railway]==> station: Yavne–East",
         "The ==[suburban]==> line Binyamina/Netanya",
         "Mademoiselle ==[from]==> Paris: Mademoiselle",
         "Khoan: ==[khoan]==> was Vietnamese",
@@ -251,6 +250,7 @@
         "Cemaes ==[head:]==> Cemaes Head",
         "Lies ==[the]==> community Dogmaels,",
         "Othello ==[(1965]==> British film):",
-        "Ciremai ==[(train):]==> Ciremai Indonesian"
+        "Ciremai ==[(train):]==> Ciremai Indonesian",
+        "1975 ==[campeonato]==> Ecuatoriano Fútbol"
     ]
 }

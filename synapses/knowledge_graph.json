@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Mejor",
-        "del mundo:",
         "Tilisolol:",
         "beta blocker",
         "Cloud",
@@ -99,10 +97,11 @@
         "1975",
         "Ecuatoriano Fútbol",
         "Florence,",
-        "Florence city"
+        "Florence city",
+        "Phillip",
+        "(baseball): Phillip"
     ],
     "edges": [
-        "Mademoiselle ==[from]==> Paris: Mademoiselle",
         "Khoan: ==[khoan]==> was Vietnamese",
         "Held ==[the]==> position Secretary",
         "Mohamed ==[nidhal]==> Khelifi: Mohamed",
@@ -251,6 +250,7 @@
         "Othello ==[(1965]==> British film):",
         "Ciremai ==[(train):]==> Ciremai Indonesian",
         "1975 ==[campeonato]==> Ecuatoriano Fútbol",
-        "Florence, ==[kentucky:]==> Florence city"
+        "Florence, ==[kentucky:]==> Florence city",
+        "Phillip ==[evans]==> (baseball): Phillip"
     ]
 }

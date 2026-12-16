@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Classics",
-        "(Glen Campbell",
         "Mejor",
         "del mundo:",
         "Tilisolol:",
@@ -99,10 +97,11 @@
         "Ciremai",
         "Ciremai Indonesian",
         "1975",
-        "Ecuatoriano Fútbol"
+        "Ecuatoriano Fútbol",
+        "Florence,",
+        "Florence city"
     ],
     "edges": [
-        "The ==[suburban]==> line Binyamina/Netanya",
         "Mademoiselle ==[from]==> Paris: Mademoiselle",
         "Khoan: ==[khoan]==> was Vietnamese",
         "Held ==[the]==> position Secretary",
@@ -251,6 +250,7 @@
         "Lies ==[the]==> community Dogmaels,",
         "Othello ==[(1965]==> British film):",
         "Ciremai ==[(train):]==> Ciremai Indonesian",
-        "1975 ==[campeonato]==> Ecuatoriano Fútbol"
+        "1975 ==[campeonato]==> Ecuatoriano Fútbol",
+        "Florence, ==[kentucky:]==> Florence city"
     ]
 }

@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Tilisolol:",
-        "beta blocker",
         "Cloud",
         "mansion located",
         "Mario",
@@ -99,10 +97,11 @@
         "Florence,",
         "Florence city",
         "Phillip",
-        "(baseball): Phillip"
+        "(baseball): Phillip",
+        "Kyrgyzstan",
+        "2000 Summer"
     ],
     "edges": [
-        "Khoan: ==[khoan]==> was Vietnamese",
         "Held ==[the]==> position Secretary",
         "Mohamed ==[nidhal]==> Khelifi: Mohamed",
         "Represented ==[tunisia]==> the 2024",
@@ -251,6 +250,7 @@
         "Ciremai ==[(train):]==> Ciremai Indonesian",
         "1975 ==[campeonato]==> Ecuatoriano Fútbol",
         "Florence, ==[kentucky:]==> Florence city",
-        "Phillip ==[evans]==> (baseball): Phillip"
+        "Phillip ==[evans]==> (baseball): Phillip",
+        "Kyrgyzstan ==[the]==> 2000 Summer"
     ]
 }

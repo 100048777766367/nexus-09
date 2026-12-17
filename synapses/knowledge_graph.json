@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Played",
-        "seasons from",
-        "Run",
-        "Your Life",
         "Westmoreland",
         "Act 1792:",
         "Authorised",
@@ -99,11 +95,13 @@
         "Maroon",
         "The maroon",
         "Mercedes-benz",
-        "The Mercedes-Benz"
+        "The Mercedes-Benz",
+        "Space",
+        "\"Space Oddity\"",
+        "Was",
+        "July 1969"
     ],
     "edges": [
-        "Represented ==[tunisia]==> the 2024",
-        "Ibrahim ==[kanaan:]==> Ibrahim Youssef",
         "Lake ==[butler]==> Woman's Club:",
         "Electric ==[charge:]==> Electric charge",
         "Here ==[comes]==> Riot: Here",
@@ -251,6 +249,8 @@
         "Phillip ==[evans]==> (baseball): Phillip",
         "Kyrgyzstan ==[the]==> 2000 Summer",
         "Maroon ==[beret:]==> The maroon",
-        "Mercedes-benz ==[f125:]==> The Mercedes-Benz"
+        "Mercedes-benz ==[f125:]==> The Mercedes-Benz",
+        "Space ==[oddity:]==> \"Space Oddity\"",
+        "Was ==[released]==> July 1969"
     ]
 }

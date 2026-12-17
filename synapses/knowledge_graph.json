@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Cloud",
-        "mansion located",
         "Mario",
         "(baseball): Mario",
         "Played",
@@ -99,10 +97,11 @@
         "Phillip",
         "(baseball): Phillip",
         "Kyrgyzstan",
-        "2000 Summer"
+        "2000 Summer",
+        "Maroon",
+        "The maroon"
     ],
     "edges": [
-        "Held ==[the]==> position Secretary",
         "Mohamed ==[nidhal]==> Khelifi: Mohamed",
         "Represented ==[tunisia]==> the 2024",
         "Ibrahim ==[kanaan:]==> Ibrahim Youssef",
@@ -251,6 +250,7 @@
         "1975 ==[campeonato]==> Ecuatoriano Fútbol",
         "Florence, ==[kentucky:]==> Florence city",
         "Phillip ==[evans]==> (baseball): Phillip",
-        "Kyrgyzstan ==[the]==> 2000 Summer"
+        "Kyrgyzstan ==[the]==> 2000 Summer",
+        "Maroon ==[beret:]==> The maroon"
     ]
 }

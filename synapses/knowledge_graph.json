@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Mario",
-        "(baseball): Mario",
         "Played",
         "seasons from",
         "Run",
@@ -99,10 +97,11 @@
         "Kyrgyzstan",
         "2000 Summer",
         "Maroon",
-        "The maroon"
+        "The maroon",
+        "Mercedes-benz",
+        "The Mercedes-Benz"
     ],
     "edges": [
-        "Mohamed ==[nidhal]==> Khelifi: Mohamed",
         "Represented ==[tunisia]==> the 2024",
         "Ibrahim ==[kanaan:]==> Ibrahim Youssef",
         "Lake ==[butler]==> Woman's Club:",
@@ -251,6 +250,7 @@
         "Florence, ==[kentucky:]==> Florence city",
         "Phillip ==[evans]==> (baseball): Phillip",
         "Kyrgyzstan ==[the]==> 2000 Summer",
-        "Maroon ==[beret:]==> The maroon"
+        "Maroon ==[beret:]==> The maroon",
+        "Mercedes-benz ==[f125:]==> The Mercedes-Benz"
     ]
 }

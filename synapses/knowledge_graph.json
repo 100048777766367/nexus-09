@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Authorised",
-        "construc",
-        "Bettany's",
         "Bettany's Book",
         "Ian",
         "(artist): Ian",
@@ -99,11 +96,12 @@
         "Was",
         "July 1969",
         "Joseph",
-        "(librarian): Joseph"
+        "(librarian): Joseph",
+        "Vai",
+        "Mal: Vai",
+        "January"
     ],
     "edges": [
-        "Electric ==[charge:]==> Electric charge",
-        "Here ==[comes]==> Riot: Here",
         "Sage ==[hall:]==> Sage Hall",
         "Originally ==[designed]==> residential buildi",
         "Gmina ==[klonowa:]==> Gmina Klonowa",
@@ -251,6 +249,8 @@
         "Mercedes-benz ==[f125:]==> The Mercedes-Benz",
         "Space ==[oddity:]==> \"Space Oddity\"",
         "Was ==[released]==> July 1969",
-        "Joseph ==[planta]==> (librarian): Joseph"
+        "Joseph ==[planta]==> (librarian): Joseph",
+        "Vai ==[passar]==> Mal: Vai",
+        "Was ==[released]==> January"
     ]
 }

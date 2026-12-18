@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lukas Werro",
-        "Interior",
         "Palace: The",
         "Houses",
         "Ministry Int",
@@ -99,10 +97,11 @@
         "Mandorock",
         "Live: Mandorock",
         "Recording",
-        "performance his"
+        "performance his",
+        "Althenia",
+        "Althenia bilocularis"
     ],
     "edges": [
-        "Gmina ==[klonowa:]==> Gmina Klonowa",
         "Its ==[seat]==> the village",
         "1-methylhistamine: ==[1-methylhistamine]==> metabolite histamine",
         "Irakli ==[kobakhidze:]==> Irakli Kobakhidze",
@@ -251,6 +250,7 @@
         "Vai ==[passar]==> Mal: Vai",
         "Was ==[released]==> January",
         "Mandorock ==[2000]==> Live: Mandorock",
-        "Recording ==[live]==> performance his"
+        "Recording ==[live]==> performance his",
+        "Althenia ==[bilocularis:]==> Althenia bilocularis"
     ]
 }

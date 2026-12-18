@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Westmoreland",
-        "Act 1792:",
         "Authorised",
         "construc",
         "Bettany's",
@@ -99,10 +97,11 @@
         "Space",
         "\"Space Oddity\"",
         "Was",
-        "July 1969"
+        "July 1969",
+        "Joseph",
+        "(librarian): Joseph"
     ],
     "edges": [
-        "Lake ==[butler]==> Woman's Club:",
         "Electric ==[charge:]==> Electric charge",
         "Here ==[comes]==> Riot: Here",
         "Sage ==[hall:]==> Sage Hall",
@@ -251,6 +250,7 @@
         "Maroon ==[beret:]==> The maroon",
         "Mercedes-benz ==[f125:]==> The Mercedes-Benz",
         "Space ==[oddity:]==> \"Space Oddity\"",
-        "Was ==[released]==> July 1969"
+        "Was ==[released]==> July 1969",
+        "Joseph ==[planta]==> (librarian): Joseph"
     ]
 }

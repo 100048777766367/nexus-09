@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Bettany's Book",
-        "Ian",
-        "(artist): Ian",
-        "Lukas",
         "Lukas Werro",
         "Interior",
         "Palace: The",
@@ -99,11 +95,13 @@
         "(librarian): Joseph",
         "Vai",
         "Mal: Vai",
-        "January"
+        "January",
+        "Mandorock",
+        "Live: Mandorock",
+        "Recording",
+        "performance his"
     ],
     "edges": [
-        "Sage ==[hall:]==> Sage Hall",
-        "Originally ==[designed]==> residential buildi",
         "Gmina ==[klonowa:]==> Gmina Klonowa",
         "Its ==[seat]==> the village",
         "1-methylhistamine: ==[1-methylhistamine]==> metabolite histamine",
@@ -251,6 +249,8 @@
         "Was ==[released]==> July 1969",
         "Joseph ==[planta]==> (librarian): Joseph",
         "Vai ==[passar]==> Mal: Vai",
-        "Was ==[released]==> January"
+        "Was ==[released]==> January",
+        "Mandorock ==[2000]==> Live: Mandorock",
+        "Recording ==[live]==> performance his"
     ]
 }

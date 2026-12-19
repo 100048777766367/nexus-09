@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Portingbury",
-        "Portingbury Hills",
         "Jackie's",
         "Jackie's Pal",
         "Amphicerus",
@@ -99,10 +97,11 @@
         "Dafny",
         "economist currently",
         "Rauner",
-        "Business Administration"
+        "Business Administration",
+        "Femoral",
+        "The femoral"
     ],
     "edges": [
-        "Pulse ==[pulse]==> 2008 techno-horror",
         "Rider ==[strong]==> and Brittany",
         "Iosif ==[loveyko:]==> Iosif Ignatyevich",
         "Guild ==[wars:]==> Eye the",
@@ -251,6 +250,7 @@
         "Althenia ==[bilocularis:]==> Althenia bilocularis",
         "Leemore ==[dafny:]==> Leemore",
         "Dafny ==[american]==> economist currently",
-        "Rauner ==[professor]==> Business Administration"
+        "Rauner ==[professor]==> Business Administration",
+        "Femoral ==[sheath:]==> The femoral"
     ]
 }

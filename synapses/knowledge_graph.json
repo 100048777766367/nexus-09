@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Amphicerus teres",
-        "Found",
         "America",
         "Olaleye",
         "Olaleye Onikuyide",
@@ -99,10 +97,11 @@
         "The femoral",
         "Rufous-eared",
         "The rufous-eared",
-        "Namibia, and"
+        "Namibia, and",
+        "Starlicide:",
+        "gull toxicant"
     ],
     "edges": [
-        "Guild ==[wars:]==> Eye the",
         "Back ==[the]==> Street: Back",
         "Paul ==[moser:]==> Paul",
         "Moser ==[american]==> philosopher who",
@@ -251,6 +250,7 @@
         "Rauner ==[professor]==> Business Administration",
         "Femoral ==[sheath:]==> The femoral",
         "Rufous-eared ==[warbler:]==> The rufous-eared",
-        "Found ==[botswana,]==> Namibia, and"
+        "Found ==[botswana,]==> Namibia, and",
+        "Starlicide: ==[starlicide]==> gull toxicant"
     ]
 }

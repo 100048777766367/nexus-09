@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Jackie's",
-        "Jackie's Pal",
-        "Amphicerus",
         "Amphicerus teres",
         "Found",
         "America",
@@ -99,11 +96,12 @@
         "Rauner",
         "Business Administration",
         "Femoral",
-        "The femoral"
+        "The femoral",
+        "Rufous-eared",
+        "The rufous-eared",
+        "Namibia, and"
     ],
     "edges": [
-        "Rider ==[strong]==> and Brittany",
-        "Iosif ==[loveyko:]==> Iosif Ignatyevich",
         "Guild ==[wars:]==> Eye the",
         "Back ==[the]==> Street: Back",
         "Paul ==[moser:]==> Paul",
@@ -251,6 +249,8 @@
         "Leemore ==[dafny:]==> Leemore",
         "Dafny ==[american]==> economist currently",
         "Rauner ==[professor]==> Business Administration",
-        "Femoral ==[sheath:]==> The femoral"
+        "Femoral ==[sheath:]==> The femoral",
+        "Rufous-eared ==[warbler:]==> The rufous-eared",
+        "Found ==[botswana,]==> Namibia, and"
     ]
 }

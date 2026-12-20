@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Dasgupta Indian",
-        "Served",
         "finance and",
         "Nothing",
         "(Forrest Frank",
@@ -99,10 +97,11 @@
         "Their",
         "Tumpal Sinaga",
         "Tanner",
-        "Tanner Tanner"
+        "Tanner Tanner",
+        "Channel",
+        "The Channel"
     ],
     "edges": [
-        "Ahmed ==[karahisari:]==> Ahmed Karahisari",
         "Darkness: ==[poet]==> Anderson:",
         "Darkness ==[young]==> adult science",
         "Brigid's ==[church,]==> Prince Edward",
@@ -251,6 +250,7 @@
         "Starlicide: ==[starlicide]==> gull toxicant",
         "Tiga ==[naga:]==> Klub Sepakbola",
         "Their ==[homebase]==> Tumpal Sinaga",
-        "Tanner ==[tanner:]==> Tanner Tanner"
+        "Tanner ==[tanner:]==> Tanner Tanner",
+        "Channel ==[country:]==> The Channel"
     ]
 }

@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "America",
-        "Olaleye",
-        "Olaleye Onikuyide",
-        "Wayana",
         "Wayana language",
         "Asim",
         "Dasgupta Indian",
@@ -99,11 +95,13 @@
         "The rufous-eared",
         "Namibia, and",
         "Starlicide:",
-        "gull toxicant"
+        "gull toxicant",
+        "Tiga",
+        "Klub Sepakbola",
+        "Their",
+        "Tumpal Sinaga"
     ],
     "edges": [
-        "Back ==[the]==> Street: Back",
-        "Paul ==[moser:]==> Paul",
         "Moser ==[american]==> philosopher who",
         "Ahmed ==[karahisari:]==> Ahmed Karahisari",
         "Darkness: ==[poet]==> Anderson:",
@@ -251,6 +249,8 @@
         "Femoral ==[sheath:]==> The femoral",
         "Rufous-eared ==[warbler:]==> The rufous-eared",
         "Found ==[botswana,]==> Namibia, and",
-        "Starlicide: ==[starlicide]==> gull toxicant"
+        "Starlicide: ==[starlicide]==> gull toxicant",
+        "Tiga ==[naga:]==> Klub Sepakbola",
+        "Their ==[homebase]==> Tumpal Sinaga"
     ]
 }

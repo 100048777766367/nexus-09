@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "finance and",
-        "Nothing",
         "(Forrest Frank",
         "Vahininchya",
         "Vahininchya Bangdya",
@@ -99,10 +97,11 @@
         "Tanner",
         "Tanner Tanner",
         "Channel",
-        "The Channel"
+        "The Channel",
+        "2015",
+        "Women's Challenge"
     ],
     "edges": [
-        "Darkness: ==[poet]==> Anderson:",
         "Darkness ==[young]==> adult science",
         "Brigid's ==[church,]==> Prince Edward",
         "Brigid's ==[church]==> Roman Catholic",
@@ -251,6 +250,7 @@
         "Tiga ==[naga:]==> Klub Sepakbola",
         "Their ==[homebase]==> Tumpal Sinaga",
         "Tanner ==[tanner:]==> Tanner Tanner",
-        "Channel ==[country:]==> The Channel"
+        "Channel ==[country:]==> The Channel",
+        "2015 ==[iihf]==> Women's Challenge"
     ]
 }

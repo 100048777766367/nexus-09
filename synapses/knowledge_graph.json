@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Wayana language",
-        "Asim",
         "Dasgupta Indian",
         "Served",
         "finance and",
@@ -99,10 +97,11 @@
         "Tiga",
         "Klub Sepakbola",
         "Their",
-        "Tumpal Sinaga"
+        "Tumpal Sinaga",
+        "Tanner",
+        "Tanner Tanner"
     ],
     "edges": [
-        "Moser ==[american]==> philosopher who",
         "Ahmed ==[karahisari:]==> Ahmed Karahisari",
         "Darkness: ==[poet]==> Anderson:",
         "Darkness ==[young]==> adult science",
@@ -251,6 +250,7 @@
         "Found ==[botswana,]==> Namibia, and",
         "Starlicide: ==[starlicide]==> gull toxicant",
         "Tiga ==[naga:]==> Klub Sepakbola",
-        "Their ==[homebase]==> Tumpal Sinaga"
+        "Their ==[homebase]==> Tumpal Sinaga",
+        "Tanner ==[tanner:]==> Tanner Tanner"
     ]
 }

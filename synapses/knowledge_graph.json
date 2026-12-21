@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "(Forrest Frank",
-        "Vahininchya",
-        "Vahininchya Bangdya",
-        "Massachusetts",
         "Representatives' 22nd",
         "Takasaki:",
         "city located",
@@ -99,11 +95,13 @@
         "Channel",
         "The Channel",
         "2015",
-        "Women's Challenge"
+        "Women's Challenge",
+        "Joli",
+        "joli village",
+        "Based",
+        "novel Moindre"
     ],
     "edges": [
-        "Darkness ==[young]==> adult science",
-        "Brigid's ==[church,]==> Prince Edward",
         "Brigid's ==[church]==> Roman Catholic",
         "Part ==[the]==> Roman Catholic",
         "Sharon ==[strzelecki:]==> Sharon Karen",
@@ -251,6 +249,8 @@
         "Their ==[homebase]==> Tumpal Sinaga",
         "Tanner ==[tanner:]==> Tanner Tanner",
         "Channel ==[country:]==> The Channel",
-        "2015 ==[iihf]==> Women's Challenge"
+        "2015 ==[iihf]==> Women's Challenge",
+        "Joli ==[village:]==> joli village",
+        "Based ==[the]==> novel Moindre"
     ]
 }

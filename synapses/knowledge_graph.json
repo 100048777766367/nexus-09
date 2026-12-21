@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Representatives' 22nd",
-        "Takasaki:",
-        "city located",
-        "August",
         "the city",
         "Daly",
         "Daly Castle",
@@ -99,11 +95,13 @@
         "Joli",
         "joli village",
         "Based",
-        "novel Moindre"
+        "novel Moindre",
+        "Neofidia",
+        "Neofidia lurida,",
+        "Grape",
+        "are found"
     ],
     "edges": [
-        "Brigid's ==[church]==> Roman Catholic",
-        "Part ==[the]==> Roman Catholic",
         "Sharon ==[strzelecki:]==> Sharon Karen",
         "She ==[portrayed]==> Austral",
         "Cicindela ==[limbata:]==> Cicindela limbata,",
@@ -251,6 +249,8 @@
         "Channel ==[country:]==> The Channel",
         "2015 ==[iihf]==> Women's Challenge",
         "Joli ==[village:]==> joli village",
-        "Based ==[the]==> novel Moindre"
+        "Based ==[the]==> novel Moindre",
+        "Neofidia ==[lurida:]==> Neofidia lurida,",
+        "Grape ==[rootworms]==> are found"
     ]
 }

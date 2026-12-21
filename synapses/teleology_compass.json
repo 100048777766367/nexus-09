@@ -1,10 +1,10 @@
 {
-    "bodhi_score_9d": 0.9784,
+    "bodhi_score_9d": 0.9766,
     "dimensions": {
-        "ahimsa": 0.9976,
+        "ahimsa": 0.9948,
         "prajna": 1.0,
-        "sunyata": 0.9968,
-        "karuna": 0.8978,
+        "sunyata": 0.993,
+        "karuna": 0.8953,
         "upaya": 1.0
     },
     "veto_enacted": false

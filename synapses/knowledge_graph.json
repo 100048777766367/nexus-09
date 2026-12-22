@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Nexus-09:",
-        "Trùng Đại",
         "Catherine",
         "(singer): Catherine",
         "1976,",
@@ -99,10 +97,11 @@
         "are found",
         "Peniche:",
         "Desportivo Peniche",
-        "was founded"
+        "was founded",
+        "Gvk",
+        "GVK Industries"
     ],
     "edges": [
-        "Cicindela ==[limbata:]==> Cicindela limbata,",
         "Will ==[smith]==> (The Fresh",
         "Matataki ==[also]==> known Piecing",
         "Always ==[tomorrow]==> (album): Always",
@@ -251,6 +250,7 @@
         "Neofidia ==[lurida:]==> Neofidia lurida,",
         "Grape ==[rootworms]==> are found",
         "Peniche: ==[grupo]==> Desportivo Peniche",
-        "The ==[club]==> was founded"
+        "The ==[club]==> was founded",
+        "Gvk ==[industries:]==> GVK Industries"
     ]
 }

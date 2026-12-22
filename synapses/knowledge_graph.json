@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "the city",
-        "Daly",
-        "Daly Castle",
         "Nexus-09:",
         "Trùng Đại",
         "Catherine",
@@ -99,11 +96,12 @@
         "Neofidia",
         "Neofidia lurida,",
         "Grape",
-        "are found"
+        "are found",
+        "Peniche:",
+        "Desportivo Peniche",
+        "was founded"
     ],
     "edges": [
-        "Sharon ==[strzelecki:]==> Sharon Karen",
-        "She ==[portrayed]==> Austral",
         "Cicindela ==[limbata:]==> Cicindela limbata,",
         "Will ==[smith]==> (The Fresh",
         "Matataki ==[also]==> known Piecing",
@@ -251,6 +249,8 @@
         "Joli ==[village:]==> joli village",
         "Based ==[the]==> novel Moindre",
         "Neofidia ==[lurida:]==> Neofidia lurida,",
-        "Grape ==[rootworms]==> are found"
+        "Grape ==[rootworms]==> are found",
+        "Peniche: ==[grupo]==> Desportivo Peniche",
+        "The ==[club]==> was founded"
     ]
 }

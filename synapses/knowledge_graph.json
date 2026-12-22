@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Catherine",
-        "(singer): Catherine",
-        "1976,",
-        "Eurovision Song",
         "Smith",
         "Leonard Bingley",
         "Day's",
@@ -99,11 +95,13 @@
         "Desportivo Peniche",
         "was founded",
         "Gvk",
-        "GVK Industries"
+        "GVK Industries",
+        "Newton",
+        "Marshes: Newton",
+        "7-hectare",
+        "biological Site"
     ],
     "edges": [
-        "Will ==[smith]==> (The Fresh",
-        "Matataki ==[also]==> known Piecing",
         "Always ==[tomorrow]==> (album): Always",
         "Was ==[released]==> through Concord",
         "Refahiye ==[district:]==> Refahiye District",
@@ -251,6 +249,8 @@
         "Grape ==[rootworms]==> are found",
         "Peniche: ==[grupo]==> Desportivo Peniche",
         "The ==[club]==> was founded",
-        "Gvk ==[industries:]==> GVK Industries"
+        "Gvk ==[industries:]==> GVK Industries",
+        "Newton ==[burgoland]==> Marshes: Newton",
+        "7-hectare ==[(21-acre)]==> biological Site"
     ]
 }

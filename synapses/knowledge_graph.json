@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Day's",
-        "Barilius evezardi",
-        "India, specificall",
-        "Moorthorpe:",
         "village the",
         "Sebastian",
         "Sebastian Kosiorek",
@@ -99,11 +95,13 @@
         "7-hectare",
         "biological Site",
         "Austrovenus",
-        "Austrovenus stutchburyi,"
+        "Austrovenus stutchburyi,",
+        "Diniz",
+        "Diniz Alpoim",
+        "1300–?)",
+        "Portuguese nobleman,"
     ],
     "edges": [
-        "Was ==[released]==> through Concord",
-        "Refahiye ==[district:]==> Refahiye District",
         "Its ==[seat]==> the town",
         "Its ==[area]==> 1,808",
         "Château ==[bourmont:]==> The Château",
@@ -251,6 +249,8 @@
         "Gvk ==[industries:]==> GVK Industries",
         "Newton ==[burgoland]==> Marshes: Newton",
         "7-hectare ==[(21-acre)]==> biological Site",
-        "Austrovenus ==[stutchburyi:]==> Austrovenus stutchburyi,"
+        "Austrovenus ==[stutchburyi:]==> Austrovenus stutchburyi,",
+        "Diniz ==[alpoim:]==> Diniz Alpoim",
+        "1300–?) ==[was]==> Portuguese nobleman,"
     ]
 }

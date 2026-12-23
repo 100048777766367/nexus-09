@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Smith",
-        "Leonard Bingley",
         "Day's",
         "Barilius evezardi",
         "India, specificall",
@@ -99,10 +97,11 @@
         "Newton",
         "Marshes: Newton",
         "7-hectare",
-        "biological Site"
+        "biological Site",
+        "Austrovenus",
+        "Austrovenus stutchburyi,"
     ],
     "edges": [
-        "Always ==[tomorrow]==> (album): Always",
         "Was ==[released]==> through Concord",
         "Refahiye ==[district:]==> Refahiye District",
         "Its ==[seat]==> the town",
@@ -251,6 +250,7 @@
         "The ==[club]==> was founded",
         "Gvk ==[industries:]==> GVK Industries",
         "Newton ==[burgoland]==> Marshes: Newton",
-        "7-hectare ==[(21-acre)]==> biological Site"
+        "7-hectare ==[(21-acre)]==> biological Site",
+        "Austrovenus ==[stutchburyi:]==> Austrovenus stutchburyi,"
     ]
 }

@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Sebastian Kosiorek",
-        "Competed",
         "2004 Summer",
         "Solli",
         "stop: Solli",
@@ -99,10 +97,11 @@
         "1300–?)",
         "Portuguese nobleman,",
         "One",
-        "New South"
+        "New South",
+        "Afcea:",
+        "International, established"
     ],
     "edges": [
-        "Its ==[area]==> 1,808",
         "Château ==[bourmont:]==> The Château",
         "Naliya ==[cantonment]==> railway station:",
         "Its ==[code]==> NLC",
@@ -251,6 +250,7 @@
         "Austrovenus ==[stutchburyi:]==> Austrovenus stutchburyi,",
         "Diniz ==[alpoim:]==> Diniz Alpoim",
         "1300–?) ==[was]==> Portuguese nobleman,",
-        "One ==[nation]==> New South"
+        "One ==[nation]==> New South",
+        "Afcea: ==[afcea]==> International, established"
     ]
 }

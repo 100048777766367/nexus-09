@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "village the",
-        "Sebastian",
         "Sebastian Kosiorek",
         "Competed",
         "2004 Summer",
@@ -99,10 +97,11 @@
         "Diniz",
         "Diniz Alpoim",
         "1300–?)",
-        "Portuguese nobleman,"
+        "Portuguese nobleman,",
+        "One",
+        "New South"
     ],
     "edges": [
-        "Its ==[seat]==> the town",
         "Its ==[area]==> 1,808",
         "Château ==[bourmont:]==> The Château",
         "Naliya ==[cantonment]==> railway station:",
@@ -251,6 +250,7 @@
         "7-hectare ==[(21-acre)]==> biological Site",
         "Austrovenus ==[stutchburyi:]==> Austrovenus stutchburyi,",
         "Diniz ==[alpoim:]==> Diniz Alpoim",
-        "1300–?) ==[was]==> Portuguese nobleman,"
+        "1300–?) ==[was]==> Portuguese nobleman,",
+        "One ==[nation]==> New South"
     ]
 }

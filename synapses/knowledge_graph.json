@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "2004 Summer",
-        "Solli",
         "stop: Solli",
         "Bob",
         "Robert William",
@@ -99,10 +97,11 @@
         "One",
         "New South",
         "Afcea:",
-        "International, established"
+        "International, established",
+        "Kim",
+        "Kim Dong-one"
     ],
     "edges": [
-        "Château ==[bourmont:]==> The Château",
         "Naliya ==[cantonment]==> railway station:",
         "Its ==[code]==> NLC",
         "Vandicholai ==[chinraasu:]==> Vandicholai Chinraasu",
@@ -251,6 +250,7 @@
         "Diniz ==[alpoim:]==> Diniz Alpoim",
         "1300–?) ==[was]==> Portuguese nobleman,",
         "One ==[nation]==> New South",
-        "Afcea: ==[afcea]==> International, established"
+        "Afcea: ==[afcea]==> International, established",
+        "Kim ==[dong-one:]==> Kim Dong-one"
     ]
 }

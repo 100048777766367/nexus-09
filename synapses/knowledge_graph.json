@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "stop: Solli",
-        "Bob",
-        "Robert William",
-        "Hosted",
         "The",
         "Pgk1p2:",
         "kinase pseudogene",
@@ -99,11 +95,13 @@
         "Afcea:",
         "International, established",
         "Kim",
-        "Kim Dong-one"
+        "Kim Dong-one",
+        "Tomohiro",
+        "Tomohiro Ishii",
+        "Signed",
+        "Japan Pro-Wrestling"
     ],
     "edges": [
-        "Naliya ==[cantonment]==> railway station:",
-        "Its ==[code]==> NLC",
         "Vandicholai ==[chinraasu:]==> Vandicholai Chinraasu",
         "Birdsong ==[(novel):]==> Birdsong 1993",
         "Faulks's ==[fourth]==> novel",
@@ -251,6 +249,8 @@
         "1300–?) ==[was]==> Portuguese nobleman,",
         "One ==[nation]==> New South",
         "Afcea: ==[afcea]==> International, established",
-        "Kim ==[dong-one:]==> Kim Dong-one"
+        "Kim ==[dong-one:]==> Kim Dong-one",
+        "Tomohiro ==[ishii:]==> Tomohiro Ishii",
+        "Signed ==[new]==> Japan Pro-Wrestling"
     ]
 }

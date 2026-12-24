@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The",
-        "Pgk1p2:",
         "kinase pseudogene",
         "Ružiná:",
         "village and",
@@ -99,10 +97,11 @@
         "Tomohiro",
         "Tomohiro Ishii",
         "Signed",
-        "Japan Pro-Wrestling"
+        "Japan Pro-Wrestling",
+        "Belgium–mexico",
+        "The nations"
     ],
     "edges": [
-        "Vandicholai ==[chinraasu:]==> Vandicholai Chinraasu",
         "Birdsong ==[(novel):]==> Birdsong 1993",
         "Faulks's ==[fourth]==> novel",
         "Somebody's ==[hero]==> (film): Somebody's",
@@ -251,6 +250,7 @@
         "Afcea: ==[afcea]==> International, established",
         "Kim ==[dong-one:]==> Kim Dong-one",
         "Tomohiro ==[ishii:]==> Tomohiro Ishii",
-        "Signed ==[new]==> Japan Pro-Wrestling"
+        "Signed ==[new]==> Japan Pro-Wrestling",
+        "Belgium–mexico ==[relations:]==> The nations"
     ]
 }

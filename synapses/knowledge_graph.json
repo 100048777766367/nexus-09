@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "5rocks:",
-        "was company",
-        "Veronica",
-        "Veronica Mihailov-Moraru",
         "Cemaes",
         "Cemaes Head",
         "Lies",
@@ -99,11 +95,13 @@
         "Ezra",
         "Ezra Ripley",
         "River",
-        "The River"
+        "The River",
+        "Cynthia",
+        "Cynthia Marie",
+        "Block",
+        "elected the"
     ],
     "edges": [
-        "Somebody's ==[hero]==> (film): Somebody's",
-        "Romain ==[armand:]==> Romain Armand",
         "Science ==[fiction]==> (Jonathan Thulin",
         "Dream ==[records]==> released the",
         "Nawab ==[nandini:]==> Nawab Nandini",
@@ -251,6 +249,8 @@
         "Signed ==[new]==> Japan Pro-Wrestling",
         "Belgium–mexico ==[relations:]==> The nations",
         "Ezra ==[ripley:]==> Ezra Ripley",
-        "River ==[bandon:]==> The River"
+        "River ==[bandon:]==> The River",
+        "Cynthia ==[block:]==> Cynthia Marie",
+        "Block ==[was]==> elected the"
     ]
 }

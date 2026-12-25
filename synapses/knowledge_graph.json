@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "kinase pseudogene",
-        "Ružiná:",
         "village and",
         "attra",
         "5rocks:",
@@ -99,10 +97,11 @@
         "Signed",
         "Japan Pro-Wrestling",
         "Belgium–mexico",
-        "The nations"
+        "The nations",
+        "Ezra",
+        "Ezra Ripley"
     ],
     "edges": [
-        "Birdsong ==[(novel):]==> Birdsong 1993",
         "Faulks's ==[fourth]==> novel",
         "Somebody's ==[hero]==> (film): Somebody's",
         "Romain ==[armand:]==> Romain Armand",
@@ -251,6 +250,7 @@
         "Kim ==[dong-one:]==> Kim Dong-one",
         "Tomohiro ==[ishii:]==> Tomohiro Ishii",
         "Signed ==[new]==> Japan Pro-Wrestling",
-        "Belgium–mexico ==[relations:]==> The nations"
+        "Belgium–mexico ==[relations:]==> The nations",
+        "Ezra ==[ripley:]==> Ezra Ripley"
     ]
 }

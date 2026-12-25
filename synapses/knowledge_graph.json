@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "village and",
-        "attra",
         "5rocks:",
         "was company",
         "Veronica",
@@ -99,10 +97,11 @@
         "Belgium–mexico",
         "The nations",
         "Ezra",
-        "Ezra Ripley"
+        "Ezra Ripley",
+        "River",
+        "The River"
     ],
     "edges": [
-        "Faulks's ==[fourth]==> novel",
         "Somebody's ==[hero]==> (film): Somebody's",
         "Romain ==[armand:]==> Romain Armand",
         "Science ==[fiction]==> (Jonathan Thulin",
@@ -251,6 +250,7 @@
         "Tomohiro ==[ishii:]==> Tomohiro Ishii",
         "Signed ==[new]==> Japan Pro-Wrestling",
         "Belgium–mexico ==[relations:]==> The nations",
-        "Ezra ==[ripley:]==> Ezra Ripley"
+        "Ezra ==[ripley:]==> Ezra Ripley",
+        "River ==[bandon:]==> The River"
     ]
 }

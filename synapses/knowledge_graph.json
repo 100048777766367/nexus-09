@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Cemaes",
-        "Cemaes Head",
         "Lies",
         "community Dogmaels,",
         "Othello",
@@ -99,10 +97,11 @@
         "Cynthia",
         "Cynthia Marie",
         "Block",
-        "elected the"
+        "elected the",
+        "Molokhiv:",
+        "village Saranchuky"
     ],
     "edges": [
-        "Science ==[fiction]==> (Jonathan Thulin",
         "Dream ==[records]==> released the",
         "Nawab ==[nandini:]==> Nawab Nandini",
         "Love ==[songs]==> (Tina Turner",
@@ -251,6 +250,7 @@
         "Ezra ==[ripley:]==> Ezra Ripley",
         "River ==[bandon:]==> The River",
         "Cynthia ==[block:]==> Cynthia Marie",
-        "Block ==[was]==> elected the"
+        "Block ==[was]==> elected the",
+        "Molokhiv: ==[molokhiv]==> village Saranchuky"
     ]
 }

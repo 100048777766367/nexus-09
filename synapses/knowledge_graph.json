@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lies",
-        "community Dogmaels,",
         "Othello",
         "British film):",
         "Ciremai",
@@ -99,10 +97,11 @@
         "Block",
         "elected the",
         "Molokhiv:",
-        "village Saranchuky"
+        "village Saranchuky",
+        "Niculești:",
+        "commune Dâmbovița"
     ],
     "edges": [
-        "Dream ==[records]==> released the",
         "Nawab ==[nandini:]==> Nawab Nandini",
         "Love ==[songs]==> (Tina Turner",
         "The ==[bitch]==> Back (Bitch",
@@ -251,6 +250,7 @@
         "River ==[bandon:]==> The River",
         "Cynthia ==[block:]==> Cynthia Marie",
         "Block ==[was]==> elected the",
-        "Molokhiv: ==[molokhiv]==> village Saranchuky"
+        "Molokhiv: ==[molokhiv]==> village Saranchuky",
+        "Niculești: ==[niculești]==> commune Dâmbovița"
     ]
 }

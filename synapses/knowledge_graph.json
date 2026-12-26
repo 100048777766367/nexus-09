@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Othello",
-        "British film):",
         "Ciremai",
         "Ciremai Indonesian",
         "1975",
@@ -99,10 +97,11 @@
         "Molokhiv:",
         "village Saranchuky",
         "Niculești:",
-        "commune Dâmbovița"
+        "commune Dâmbovița",
+        "Barbara",
+        "Barbara Rodell"
     ],
     "edges": [
-        "Nawab ==[nandini:]==> Nawab Nandini",
         "Love ==[songs]==> (Tina Turner",
         "The ==[bitch]==> Back (Bitch",
         "Geographical ==[kaleidoscope:]==> Geographical kaleidoscope",
@@ -251,6 +250,7 @@
         "Cynthia ==[block:]==> Cynthia Marie",
         "Block ==[was]==> elected the",
         "Molokhiv: ==[molokhiv]==> village Saranchuky",
-        "Niculești: ==[niculești]==> commune Dâmbovița"
+        "Niculești: ==[niculești]==> commune Dâmbovița",
+        "Barbara ==[rodell:]==> Barbara Rodell"
     ]
 }

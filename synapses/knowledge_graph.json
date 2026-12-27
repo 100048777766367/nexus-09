@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Phillip",
-        "(baseball): Phillip",
         "Kyrgyzstan",
         "2000 Summer",
         "Maroon",
@@ -99,10 +97,11 @@
         "Prima",
         "telescope): PRIMA",
         "The",
-        "will the"
+        "will the",
+        "Afinidades",
+        "Afinidades the"
     ],
     "edges": [
-        "Juan ==[daniel]==> García Treviño:",
         "Most ==[well]==> known for",
         "Suzi ==[quatro:]==> Susan Kay",
         "The ==[1970s,]==> she scored",
@@ -251,6 +250,7 @@
         "Barbara ==[rodell:]==> Barbara Rodell",
         "Volvo ==[b59:]==> The Volvo",
         "Prima ==[(space]==> telescope): PRIMA",
-        "The ==[spacecraft]==> will the"
+        "The ==[spacecraft]==> will the",
+        "Afinidades ==[(film):]==> Afinidades the"
     ]
 }

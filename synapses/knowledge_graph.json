@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Ciremai",
-        "Ciremai Indonesian",
         "1975",
         "Ecuatoriano Fútbol",
         "Florence,",
@@ -99,10 +97,11 @@
         "Niculești:",
         "commune Dâmbovița",
         "Barbara",
-        "Barbara Rodell"
+        "Barbara Rodell",
+        "Volvo",
+        "The Volvo"
     ],
     "edges": [
-        "Love ==[songs]==> (Tina Turner",
         "The ==[bitch]==> Back (Bitch",
         "Geographical ==[kaleidoscope:]==> Geographical kaleidoscope",
         "Juan ==[daniel]==> García Treviño:",
@@ -251,6 +250,7 @@
         "Block ==[was]==> elected the",
         "Molokhiv: ==[molokhiv]==> village Saranchuky",
         "Niculești: ==[niculești]==> commune Dâmbovița",
-        "Barbara ==[rodell:]==> Barbara Rodell"
+        "Barbara ==[rodell:]==> Barbara Rodell",
+        "Volvo ==[b59:]==> The Volvo"
     ]
 }

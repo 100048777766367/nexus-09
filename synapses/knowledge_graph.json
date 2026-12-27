@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "1975",
-        "Ecuatoriano Fútbol",
-        "Florence,",
-        "Florence city",
         "Phillip",
         "(baseball): Phillip",
         "Kyrgyzstan",
@@ -99,11 +95,13 @@
         "Barbara",
         "Barbara Rodell",
         "Volvo",
-        "The Volvo"
+        "The Volvo",
+        "Prima",
+        "telescope): PRIMA",
+        "The",
+        "will the"
     ],
     "edges": [
-        "The ==[bitch]==> Back (Bitch",
-        "Geographical ==[kaleidoscope:]==> Geographical kaleidoscope",
         "Juan ==[daniel]==> García Treviño:",
         "Most ==[well]==> known for",
         "Suzi ==[quatro:]==> Susan Kay",
@@ -251,6 +249,8 @@
         "Molokhiv: ==[molokhiv]==> village Saranchuky",
         "Niculești: ==[niculești]==> commune Dâmbovița",
         "Barbara ==[rodell:]==> Barbara Rodell",
-        "Volvo ==[b59:]==> The Volvo"
+        "Volvo ==[b59:]==> The Volvo",
+        "Prima ==[(space]==> telescope): PRIMA",
+        "The ==[spacecraft]==> will the"
     ]
 }

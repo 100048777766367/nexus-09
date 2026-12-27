@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Kyrgyzstan",
-        "2000 Summer",
-        "Maroon",
         "The maroon",
         "Mercedes-benz",
         "The Mercedes-Benz",
@@ -99,11 +96,12 @@
         "The",
         "will the",
         "Afinidades",
-        "Afinidades the"
+        "Afinidades the",
+        "Tantsi:",
+        "album the",
+        "released March"
     ],
     "edges": [
-        "Most ==[well]==> known for",
-        "Suzi ==[quatro:]==> Susan Kay",
         "The ==[1970s,]==> she scored",
         "Sold ==[(1915]==> film): Sold",
         "One ==[wish]==> (Deborah Cox",
@@ -251,6 +249,8 @@
         "Volvo ==[b59:]==> The Volvo",
         "Prima ==[(space]==> telescope): PRIMA",
         "The ==[spacecraft]==> will the",
-        "Afinidades ==[(film):]==> Afinidades the"
+        "Afinidades ==[(film):]==> Afinidades the",
+        "Tantsi: ==[tantsi]==> album the",
+        "Was ==[originally]==> released March"
     ]
 }

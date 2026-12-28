@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The Mercedes-Benz",
-        "Space",
         "\"Space Oddity\"",
         "Was",
         "July 1969",
@@ -99,10 +97,11 @@
         "album the",
         "released March",
         "Glanusk",
-        "Glanusk Park"
+        "Glanusk Park",
+        "2018",
+        "State Bulldogs"
     ],
     "edges": [
-        "Sold ==[(1915]==> film): Sold",
         "One ==[wish]==> (Deborah Cox",
         "Was ==[released]==> Arista Records",
         "Mount ==[democrat:]==> Mount Democrat",
@@ -251,6 +250,7 @@
         "Afinidades ==[(film):]==> Afinidades the",
         "Tantsi: ==[tantsi]==> album the",
         "Was ==[originally]==> released March",
-        "Glanusk ==[park:]==> Glanusk Park"
+        "Glanusk ==[park:]==> Glanusk Park",
+        "2018 ==[fresno]==> State Bulldogs"
     ]
 }

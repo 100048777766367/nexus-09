@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The maroon",
-        "Mercedes-benz",
         "The Mercedes-Benz",
         "Space",
         "\"Space Oddity\"",
@@ -99,10 +97,11 @@
         "Afinidades the",
         "Tantsi:",
         "album the",
-        "released March"
+        "released March",
+        "Glanusk",
+        "Glanusk Park"
     ],
     "edges": [
-        "The ==[1970s,]==> she scored",
         "Sold ==[(1915]==> film): Sold",
         "One ==[wish]==> (Deborah Cox",
         "Was ==[released]==> Arista Records",
@@ -251,6 +250,7 @@
         "The ==[spacecraft]==> will the",
         "Afinidades ==[(film):]==> Afinidades the",
         "Tantsi: ==[tantsi]==> album the",
-        "Was ==[originally]==> released March"
+        "Was ==[originally]==> released March",
+        "Glanusk ==[park:]==> Glanusk Park"
     ]
 }

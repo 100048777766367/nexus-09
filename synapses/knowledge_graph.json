@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "\"Space Oddity\"",
-        "Was",
-        "July 1969",
-        "Joseph",
         "(librarian): Joseph",
         "Vai",
         "Mal: Vai",
@@ -99,11 +95,13 @@
         "Glanusk",
         "Glanusk Park",
         "2018",
-        "State Bulldogs"
+        "State Bulldogs",
+        "Marian",
+        "Marian Gobius",
+        "Her",
+        "was part"
     ],
     "edges": [
-        "One ==[wish]==> (Deborah Cox",
-        "Was ==[released]==> Arista Records",
         "Mount ==[democrat:]==> Mount Democrat",
         "One ==[the]==> state's",
         "Ashtabula ==[county]==> Medical Center:",
@@ -251,6 +249,8 @@
         "Tantsi: ==[tantsi]==> album the",
         "Was ==[originally]==> released March",
         "Glanusk ==[park:]==> Glanusk Park",
-        "2018 ==[fresno]==> State Bulldogs"
+        "2018 ==[fresno]==> State Bulldogs",
+        "Marian ==[gobius:]==> Marian Gobius",
+        "Her ==[work]==> was part"
     ]
 }

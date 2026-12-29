@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "(librarian): Joseph",
-        "Vai",
-        "Mal: Vai",
-        "January",
         "Mandorock",
         "Live: Mandorock",
         "Recording",
@@ -99,11 +95,13 @@
         "Marian",
         "Marian Gobius",
         "Her",
-        "was part"
+        "was part",
+        "Rockstar",
+        "song): \"Rockstar\"",
+        "Was",
+        "the first"
     ],
     "edges": [
-        "Mount ==[democrat:]==> Mount Democrat",
-        "One ==[the]==> state's",
         "Ashtabula ==[county]==> Medical Center:",
         "Like ==[dragon]==> Gaiden: The",
         "Lambom ==[island:]==> Lambom Island",
@@ -251,6 +249,8 @@
         "Glanusk ==[park:]==> Glanusk Park",
         "2018 ==[fresno]==> State Bulldogs",
         "Marian ==[gobius:]==> Marian Gobius",
-        "Her ==[work]==> was part"
+        "Her ==[work]==> was part",
+        "Rockstar ==[(poison]==> song): \"Rockstar\"",
+        "Was ==[released]==> the first"
     ]
 }

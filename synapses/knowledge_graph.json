@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Mandorock",
-        "Live: Mandorock",
         "Recording",
         "performance his",
         "Althenia",
@@ -99,10 +97,11 @@
         "Rockstar",
         "song): \"Rockstar\"",
         "Was",
-        "the first"
+        "the first",
+        "Yale",
+        "Yacht Club:"
     ],
     "edges": [
-        "Ashtabula ==[county]==> Medical Center:",
         "Like ==[dragon]==> Gaiden: The",
         "Lambom ==[island:]==> Lambom Island",
         "Luckey: ==[charles]==> Dana Luckey",
@@ -251,6 +250,7 @@
         "Marian ==[gobius:]==> Marian Gobius",
         "Her ==[work]==> was part",
         "Rockstar ==[(poison]==> song): \"Rockstar\"",
-        "Was ==[released]==> the first"
+        "Was ==[released]==> the first",
+        "Yale ==[corinthian]==> Yacht Club:"
     ]
 }

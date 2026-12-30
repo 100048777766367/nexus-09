@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Recording",
-        "performance his",
         "Althenia",
         "Althenia bilocularis",
         "Leemore",
@@ -99,10 +97,11 @@
         "Was",
         "the first",
         "Yale",
-        "Yacht Club:"
+        "Yacht Club:",
+        "Median",
+        "geometry, the"
     ],
     "edges": [
-        "Like ==[dragon]==> Gaiden: The",
         "Lambom ==[island:]==> Lambom Island",
         "Luckey: ==[charles]==> Dana Luckey",
         "Kim ==[sung]==> Military University:",
@@ -251,6 +250,7 @@
         "Her ==[work]==> was part",
         "Rockstar ==[(poison]==> song): \"Rockstar\"",
         "Was ==[released]==> the first",
-        "Yale ==[corinthian]==> Yacht Club:"
+        "Yale ==[corinthian]==> Yacht Club:",
+        "Median ==[triangle:]==> geometry, the"
     ]
 }

@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Althenia",
-        "Althenia bilocularis",
         "Leemore",
         "Dafny",
         "economist currently",
@@ -99,10 +97,11 @@
         "Yale",
         "Yacht Club:",
         "Median",
-        "geometry, the"
+        "geometry, the",
+        "John",
+        "Farm: John"
     ],
     "edges": [
-        "Lambom ==[island:]==> Lambom Island",
         "Luckey: ==[charles]==> Dana Luckey",
         "Kim ==[sung]==> Military University:",
         "College ==[visual]==> Arts: The",
@@ -251,6 +250,7 @@
         "Rockstar ==[(poison]==> song): \"Rockstar\"",
         "Was ==[released]==> the first",
         "Yale ==[corinthian]==> Yacht Club:",
-        "Median ==[triangle:]==> geometry, the"
+        "Median ==[triangle:]==> geometry, the",
+        "John ==[gehman]==> Farm: John"
     ]
 }

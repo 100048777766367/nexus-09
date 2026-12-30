@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "Leemore",
         "Dafny",
         "economist currently",
         "Rauner",
@@ -99,10 +98,10 @@
         "Median",
         "geometry, the",
         "John",
-        "Farm: John"
+        "Farm: John",
+        "Honour: The"
     ],
     "edges": [
-        "Luckey: ==[charles]==> Dana Luckey",
         "Kim ==[sung]==> Military University:",
         "College ==[visual]==> Arts: The",
         "Muhsin ==[muhammad:]==> Muhsin Muhammad",
@@ -251,6 +250,7 @@
         "Was ==[released]==> the first",
         "Yale ==[corinthian]==> Yacht Club:",
         "Median ==[triangle:]==> geometry, the",
-        "John ==[gehman]==> Farm: John"
+        "John ==[gehman]==> Farm: John",
+        "The ==[maid]==> Honour: The"
     ]
 }

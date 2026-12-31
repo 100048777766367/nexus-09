@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Femoral",
-        "The femoral",
-        "Rufous-eared",
         "The rufous-eared",
         "Namibia, and",
         "Starlicide:",
@@ -99,11 +96,12 @@
         "Emargidromus:",
         "genus spiders",
         "Lasse",
-        "Lars Gunnar"
+        "Lars Gunnar",
+        "2019",
+        "The 2019",
+        "117th edit"
     ],
     "edges": [
-        "Muhsin ==[muhammad:]==> Muhsin Muhammad",
-        "Foundation ==[(breakage]==> album): Foundation",
         "The ==[album's]==> main styles",
         "Ophir ==[pines-paz:]==> Ophir Pines-Paz",
         "Juan ==[mirabal:]==> Juan Mirabal,",
@@ -251,6 +249,8 @@
         "John ==[gehman]==> Farm: John",
         "The ==[maid]==> Honour: The",
         "Emargidromus: ==[emargidromus]==> genus spiders",
-        "Lasse ==[eriksson:]==> Lars Gunnar"
+        "Lasse ==[eriksson:]==> Lars Gunnar",
+        "2019 ==[paris–roubaix:]==> The 2019",
+        "Was ==[the]==> 117th edit"
     ]
 }

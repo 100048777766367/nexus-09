@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Rauner",
-        "Business Administration",
         "Femoral",
         "The femoral",
         "Rufous-eared",
@@ -99,10 +97,11 @@
         "Farm: John",
         "Honour: The",
         "Emargidromus:",
-        "genus spiders"
+        "genus spiders",
+        "Lasse",
+        "Lars Gunnar"
     ],
     "edges": [
-        "College ==[visual]==> Arts: The",
         "Muhsin ==[muhammad:]==> Muhsin Muhammad",
         "Foundation ==[(breakage]==> album): Foundation",
         "The ==[album's]==> main styles",
@@ -251,6 +250,7 @@
         "Median ==[triangle:]==> geometry, the",
         "John ==[gehman]==> Farm: John",
         "The ==[maid]==> Honour: The",
-        "Emargidromus: ==[emargidromus]==> genus spiders"
+        "Emargidromus: ==[emargidromus]==> genus spiders",
+        "Lasse ==[eriksson:]==> Lars Gunnar"
     ]
 }

@@ -4,14 +4,14 @@
         "identity": "100048777766367/nexus-09",
         "role": "APEX_HYPER_NEXUS",
         "generation": "F9_CỬU_TRÙNG_TỔNG_HỢP",
-        "epoch": 220,
+        "epoch": 221,
         "architecture": "4_Hyper_Lobes_Dipolar_Synthesis"
     },
-    "epoch": 220,
-    "timestamp": 1798669879,
+    "epoch": 221,
+    "timestamp": 1798701962,
     "gradients": [
-        -0.0161,
-        0.031
+        0.0164,
+        -0.0312
     ],
     "gossip_network": [
         "100048777766367/nexus-08",
@@ -34,5 +34,5 @@
         "100048777766367/nexus-06",
         "100048777766367/shunya"
     ],
-    "quantum_cid": "ec3997b00dea8c4da6a420a6edaf9eb2cd644a61080d955619e069416593cbdd7257708c0355e9aa30b909ca3108e9a380f66a0ae1594dd7307d767ebdb55b29"
+    "quantum_cid": "c80c6850a79a268956a7c0d836b96a5953fe464b25f28eae434a92e5b08c6ef95060d0add656ab1dd08b78260d3cd34b5577590395a3cd7144d0c8a21263e863"
 }

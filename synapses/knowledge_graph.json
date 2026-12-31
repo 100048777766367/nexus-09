@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Dafny",
-        "economist currently",
         "Rauner",
         "Business Administration",
         "Femoral",
@@ -99,10 +97,11 @@
         "geometry, the",
         "John",
         "Farm: John",
-        "Honour: The"
+        "Honour: The",
+        "Emargidromus:",
+        "genus spiders"
     ],
     "edges": [
-        "Kim ==[sung]==> Military University:",
         "College ==[visual]==> Arts: The",
         "Muhsin ==[muhammad:]==> Muhsin Muhammad",
         "Foundation ==[(breakage]==> album): Foundation",
@@ -251,6 +250,7 @@
         "Yale ==[corinthian]==> Yacht Club:",
         "Median ==[triangle:]==> geometry, the",
         "John ==[gehman]==> Farm: John",
-        "The ==[maid]==> Honour: The"
+        "The ==[maid]==> Honour: The",
+        "Emargidromus: ==[emargidromus]==> genus spiders"
     ]
 }

@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Tiga",
-        "Klub Sepakbola",
         "Their",
         "Tumpal Sinaga",
         "Tanner",
@@ -99,10 +97,11 @@
         "Tonči",
         "Tonči Huljić",
         "Best",
-        "the founding"
+        "the founding",
+        "Kadyrovites:",
+        "Kadyrovtsy Akhmat"
     ],
     "edges": [
-        "Juan ==[mirabal:]==> Juan Mirabal,",
         "Minx ==[(tv]==> series): Minx",
         "Willie ==[drewrey:]==> Willie James",
         "Tears ==[(sabrina]==> Carpenter song):",
@@ -251,6 +250,7 @@
         "2019 ==[paris–roubaix:]==> The 2019",
         "Was ==[the]==> 117th edit",
         "Tonči ==[huljić:]==> Tonči Huljić",
-        "Best ==[known]==> the founding"
+        "Best ==[known]==> the founding",
+        "Kadyrovites: ==[kadyrovites]==> Kadyrovtsy Akhmat"
     ]
 }

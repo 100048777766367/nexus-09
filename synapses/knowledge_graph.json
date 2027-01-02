@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Channel",
-        "The Channel",
         "2015",
         "Women's Challenge",
         "Joli",
@@ -99,10 +97,11 @@
         "Jeannette",
         "Jeannette Scott",
         "She",
-        "the head"
+        "the head",
+        "Aeoliscus",
+        "Aeoliscus strigatus,"
     ],
     "edges": [
-        "Tears ==[(sabrina]==> Carpenter song):",
         "Was ==[released]==> August 29,",
         "Walter ==[bora:]==> The Walter",
         "State ==[street]==> Preacher: Samuel",
@@ -251,6 +250,7 @@
         "Best ==[known]==> the founding",
         "Kadyrovites: ==[kadyrovites]==> Kadyrovtsy Akhmat",
         "Jeannette ==[scott:]==> Jeannette Scott",
-        "She ==[became]==> the head"
+        "She ==[became]==> the head",
+        "Aeoliscus ==[strigatus:]==> Aeoliscus strigatus,"
     ]
 }
